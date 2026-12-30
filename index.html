@@ -1,287 +1,86 @@
-<!DOCTYPE html>
-<html>
-
+<!doctype html>
+<html lang="vi">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta property="og:title" content="Showroom Cao Quỳnh">
-  <meta property="og:description"
-    content="Chào mừng bạn đến với showroom Gạch Men Cao Quỳnh! Chúng tôi cung cấp các sản phẩm gạch men đẹp, chất lượng cao, đa dạng về mẫu mã và còn nhiều thứ khác cho ngôi nhà của bạn. Hãy khám phá bộ sưu tập sản phẩm độc đáo của chúng tôi và tìm kiếm lựa chọn phù hợp cho không gian của bạn">
-  <meta property="og:image" content=" https://drive.google.com/uc?export=view&id=1N-u9zq-_ocINQWaqbwit3f2e4NVN1uYg">
-  <link rel="apple-touch-icon" sizes="180x180" href="./image/Logos/favicon-logo-1-apple-touch-icon.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2ec">
+  <meta name="description" content="Showroom Cao Quỳnh – gạch ốp lát, thiết bị vệ sinh và sơn. Khám phá bộ sưu tập và liên hệ showroom để được tư vấn.">
+  <meta property="og:title" content="Showroom Cao Quỳnh | Gạch ốp lát & Thiết bị vệ sinh">
+  <meta property="og:description" content="Lựa chọn vật liệu hoàn thiện cho không gian sống tại Showroom Cao Quỳnh.">
+  <meta property="og:image" content="https://drive.google.com/uc?export=view&id=1N-u9zq-_ocINQWaqbwit3f2e4NVN1uYg">
   <link rel="icon" type="image/png" sizes="32x32" href="./image/Logos/favicon-logo-1-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="./image/Logos/favicon-logo-1-16x16.png">
-  <link rel="manifest" href="/site.webmanifest">
-  <title>Showroom Cao Quỳnh</title>
-  <!-- custom css link -->
-  <link rel="stylesheet" rel="preload" href="./css/style.css">
-  <link rel="stylesheet" href="./css/slider.css">
-  <link rel="stylesheet" href="./css/zalo.css">
-
-  <!-- Font awesome  -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css"
-    integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w=="
-    crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <!-- Boxicons CDN Link -->
-  <link href='https://unpkg.com/boxicons@2.0.7/css/boxicons.min.css' rel='stylesheet'>
-  <!-- Bootstrap -->
-  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
-    integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+  <link rel="stylesheet" href="./css/modern-mobile.css?v=4">
+  <title>Showroom Cao Quỳnh | Gạch ốp lát & Thiết bị vệ sinh</title>
 </head>
-
 <body>
-  <nav>
-    <div class="navbar">
-      <i class='bx bx-menu'></i>
-      <div class="logo">
-        <img src="./image/Logos/QC_logo.webp">
-      </div>
-      <div class="nav-links">
-        <div class="sidebar-logo">
-          <span class="logo-name">CQ</span>
-          <i class='bx bx-x'></i>
-        </div>
-        <ul class="links">
-          <li><a href="./index.html">HOME</a></li>
-          <li>
-            <a href="./thiet-bi.html">THIẾT BỊ</a>
-            <i class='bx bxs-chevron-down htmlcss-arrow arrow  '></i>
-            <ul class="htmlCss-sub-menu sub-menu">
-              <li><a href="./thiet-bi.html#bon-ve-sinh">BỒN VỆ SINH</a></li>
-              <li><a href="./thiet-bi.html#chau-rua-mat">CHẬU RỬA MẶT</a></li>
-              <li><a href="./thiet-bi.html#sen-voi">SEN VÒI</a></li>
-              <li><a href="./thiet-bi.html#binh-nong-lanh">BÌNH NÓNG LẠNH</a></li>
-              <li><a href="./thiet-bi.html#bon-tam">BỒN TẮM</a></li>
-              <li class="more">
-                <span><a href="xem-them">XEM THÊM</a>
-                  <i class='bx bxs-chevron-right arrow more-arrow'></i>
-                </span>
-                <ul class="more-sub-menu sub-menu">
-                  <li><a href="./thiet-bi.html#ke-do">KỆ ĐỠ</a></li>
-                  <li><a href="./thiet-bi.html#demo-nha-tam">DEMO NHÀ TẮM</a></li>
-                </ul>
-              </li>
-            </ul>
-          </li>
-          <li>
-            <a href="./gach.html">GẠCH</a>
-            <i class='bx bxs-chevron-down js-arrow arrow '></i>
-            <ul class="js-sub-menu sub-menu">
-              <li><a href="./gach.html#gach-op-lat">GẠCH ỐP TƯỜNG NHÀ</a></li>
-              <li><a href="./gach.html#gach-lat-nen-nha">GẠCH LÁT NỀN NHÀ</a></li>
-              <li><a href="./gach.html#gach-san-vuon">GẠCH SÂN VƯỜN</a></li>
-              <li><a href="./gach.html#gach-nen-nha-tam">GẠCH NỀN NHÀ TẮM</a></li>
-              <li><a href="./gach.html#gach-trang-tri">GẠCH TRANG TRÍ</a></li>
-              <li><a href="./gach.html#gach-tranh">GẠCH ỐP TRANH</a></li>
-              <li><a href="./gach.html#gach-tham">GẠCH THẢM</a></li>
-              <li><a href="./gach.html#cot-da">TRỤ ĐÁ</a></li>
-            </ul>
-          </li>
-          <li><a href="./son.html">SƠN</a></li>
-          <li><a href="./du-an.html">DỰ ÁN</a></li>
-          <li><a href="https://goo.gl/maps/ZgVkjAxYu5rxD4uX8">ĐỊA CHỈ</a></li>
-        </ul>
-      </div>
-      <div class="search-box">
-        <i class='bx bx-search'></i>
-        <div class="input-box">
-          <input type="text" placeholder="Tìm kiếm chưa được hỗ trợ...">
-        </div>
-      </div>
+  <a class="skip-link" href="#main">Bỏ qua điều hướng</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./index.html" aria-label="Showroom Cao Quỳnh - Trang chủ">
+        <img src="./image/Logos/QC_logo.webp" alt="Logo Showroom Cao Quỳnh">
+        <span class="brand-copy"><strong>CAO QUỲNH</strong><small>GẠCH MEN & THIẾT BỊ</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Mở menu" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Điều hướng chính">
+        <a class="active" href="./index.html">Trang chủ</a>
+        <a href="./gach.html">Gạch ốp lát</a>
+        <a href="./thiet-bi.html">Thiết bị vệ sinh</a>
+        <a href="./son.html">Sơn</a>
+        <a href="./du-an.html">Dự án</a>
+        <a href="#showrooms">Liên hệ</a>
+      </nav>
+      <a class="header-call" href="tel:0975729739">0975 729 739</a>
     </div>
-  </nav>
-
-  <div class="float-icon-hotline">
-    <ul class="left-icon hotline">
-      <li class="hotline_float_icon"><a target="_blank" rel="nofollow" id="messengerButton"
-          href="https://zalo.me/0975729739"><i class="fa fa-zalo animated infinite tada"></i><span>Zalo</span></a></li>
-    </ul>
-  </div>
-
-  <div class="hotline-phone-ring-wrap">
-    <div class="hotline-phone-ring">
-      <div class="hotline-phone-ring-circle"></div>
-      <div class="hotline-phone-ring-circle-fill"></div>
-      <div class="hotline-phone-ring-img-circle"> <a href="tel:0975729739" class="pps-btn-img"> <img
-            src="https://netweb.vn/img/hotline/icon.png" alt="so dien thoai" width="50"> </a></div>
-    </div>
-    <div class="hotline-bar">
-      <a href="tel:0975729739"> <span class="text-hotline">0975729739</span> </a>
-    </div>
-  </div>
-
-  <section id="top" class="hero">
-    <div class="hero-content">
-      <h2 class="hero-subtitle">
-        Chào mừng đến với
-      </h2>
-      <h1 class="hero-title">
-        SHOWROOM CAO QUỲNH
-      </h1>
-      <div class="button-container">
-        <a href="./gach.html">
-          <div class="image-button">Gạch</div>
-        </a>
-        <a href="./son.html">
-          <div class="image-button">Sơn</div>
-        </a>
-        <a href="./thiet-bi.html">
-          <div class="image-button">Thiết Bị</div>
-        </a>
-        <a href="./du-an.html">
-          <div class="image-button">Dự Án</div>
-        </a>
-        <a href="https://goo.gl/maps/rkbKERMP9CdQUvTj7">
-          <div class="image-button">Địa Chỉ</div>
-        </a>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="hero-shade"></div>
+      <div class="hero-inner">
+        <p class="eyebrow hero-eyebrow">SHOWROOM CAO QUỲNH</p>
+        <h1>Hoàn thiện không gian sống<br><em>bằng lựa chọn tinh tế.</em></h1>
+        <p class="hero-description">Khám phá các dòng gạch ốp lát, thiết bị vệ sinh và sơn cho ngôi nhà của bạn.</p>
+        <div class="hero-actions"><a class="button button-light" href="./gach.html">Khám phá sản phẩm <span>↗</span></a><a class="hero-text-link" href="#showrooms">Tìm showroom gần bạn</a></div>
       </div>
-    </div>
-  </section>
-  
-    <div class="button">
-    <a href="./index.html#top"><i class="fas fa-arrow-up"></i></a>
-  </div>
-
-  <section id="icon">
-    <div class="icon-list">
-      <div class="icon-banner">
-        <img src="./image/Logos/clock-icon.webp">
-        <div class="clock-icon">
-          <h3>Mở cửa từ 7h00 - 21h00</h3>
-        </div>
+      <div class="hero-caption"><span>01 / 04</span><span>VẬT LIỆU CHO KHÔNG GIAN SỐNG</span></div>
+    </section>
+    <section class="trust-strip" aria-label="Thông tin showroom">
+      <div class="trust-item"><img class="trust-icon-img" src="./image/Logos/clock-icon.webp" alt=""><div><strong>07:00 – 21:00</strong><small>Giờ mở cửa</small></div></div>
+      <div class="trust-item"><img class="trust-icon-img" src="./image/Logos/brick-icon.webp" alt=""><div><strong>Có kho chứa gạch</strong><small>Nhiều lựa chọn</small></div></div>
+      <div class="trust-item"><img class="trust-icon-img" src="./image/Logos/diamond-icon.webp" alt=""><div><strong>Chất lượng</strong><small>Ưu tiên hàng đầu</small></div></div>
+      <div class="trust-item"><img class="trust-icon-img" src="./image/Logos/bh-icon.webp" alt=""><div><strong>Bảo hành uy tín</strong><small>Theo từng sản phẩm</small></div></div>
+    </section>
+    <section class="section category-section" id="categories">
+      <div class="section-heading"><div><p class="eyebrow">DANH MỤC SẢN PHẨM</p><h2>Tìm cảm hứng<br><em>cho ngôi nhà của bạn.</em></h2></div><a class="inline-link" href="./gach.html">Xem danh mục <span>↗</span></a></div>
+      <div class="category-grid">
+        <a class="category-card" href="./gach.html"><div class="category-image"><img src="./css/brick-banner.webp" alt="Bộ sưu tập gạch ốp lát" loading="lazy"></div><div class="category-meta"><div><span>01 / VẬT LIỆU HOÀN THIỆN</span><h3>Gạch ốp lát</h3></div><b>↗</b></div></a>
+        <a class="category-card" href="./thiet-bi.html"><div class="category-image"><img src="./css/device-banner.webp" alt="Thiết bị vệ sinh cho phòng tắm" loading="lazy"></div><div class="category-meta"><div><span>02 / PHÒNG TẮM</span><h3>Thiết bị vệ sinh</h3></div><b>↗</b></div></a>
+        <a class="category-card" href="./son.html"><div class="category-image"><img src="./css/paint-banner.webp" alt="Sơn trang trí nội ngoại thất" loading="lazy"></div><div class="category-meta"><div><span>03 / MÀU SẮC & CẢM XÚC</span><h3>Sơn</h3></div><b>↗</b></div></a>
+        <a class="category-card" href="./du-an.html"><div class="category-image"><img src="./css/project-banner.webp" alt="Các dự án đã thực hiện" loading="lazy"></div><div class="category-meta"><div><span>04 / CẢM HỨNG THỰC TẾ</span><h3>Dự án</h3></div><b>↗</b></div></a>
       </div>
-
-      <div class="icon-banner">
-        <img src="./image/Logos/brick-icon.webp">
-        <div class="brick-storage">
-          <h3>Có kho chứa gạch</h3>
-        </div>
-      </div>
-
-      <div class="icon-banner">
-        <img src="./image/Logos/diamond-icon.webp">
-        <div class="diamond-quality">
-          <h3>Chất Lượng Hàng Đầu</h3>
-        </div>
-      </div>
-
-      <div class="icon-banner">
-        <img src="./image/Logos/bh-icon.webp">
-        <div class="bao-hanh">
-          <h3>Bảo Hành Uy Tín</h3>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="FAQ">
-    <div class="sub-text">
-      <h1>CÂU HỎI THƯỜNG GẶP</h1>
-    </div>
-    <div class="accordion">
-      <div class="image-box">
-        <img src="./image/FAQ.webp" alt="Accordion Image">
-      </div>
-      <div class="accordion-text">
-        <ul class="faq-text">
-          <li>
-            <div class="question-arrow">
-              <span class="question">Cách để sử dụng trang web trên điện thoại?</span>
-              <i class="bx bxs-chevron-down arrow"></i>
-            </div>
-            <p>Đối với những thiết bị di động, hãy chú ý đến "dấu ba gạch" ở góc trái trên cùng... Nhấn vào đó để mở
-              bảng lựa chọn hoặc bạn có thể dùng luôn nút điều hướng trên ảnh bìa!</p>
-            <span class="line"></span>
-          </li>
-          <li>
-            <div class="question-arrow">
-              <span class="question">Sản phẩm của Showroom Cao Quỳnh bao gồm những gì?</span>
-              <i class="bx bxs-chevron-down arrow"></i>
-            </div>
-            <p>Sản phẩm của chúng tôi bao gồm: Các loại gạch ốp lát, gạch sân vườn gạch nhà tắm... Thiết bị phụ kiện vệ
-              sinh cùng nhiều loại sơn tường nhà... Với sự đa dạng và chất lượng cao, chúng tôi cam kết mang đến hình
-              ảnh cho ngôi nhà của bạn tuyệt vời nhất!</p>
-            <span class="line"></span>
-          </li>
-          <li>
-            <div class="question-arrow">
-              <span class="question">Sản phẩm có được bảo hành không?</span>
-              <i class="bx bxs-chevron-down arrow"></i>
-            </div>
-            <p>Tuỳ Vào Từng Loại Sản Phẩm Có Thể Có Thời Gian Bảo Hành Khác Nhau! </p>
-            <span class="line"></span>
-          </li>
-          <li>
-            <div class="question-arrow">
-              <span class="question">Tại sao cửa hàng lại mang tên Cao Quỳnh?</span>
-              <i class="bx bxs-chevron-down arrow"></i>
-            </div>
-            <p>
-              Để tránh mọi người nhầm lẫn thì chủ cửa hàng tên là Cao Văn Thắng, Cao Quỳnh là tên của con gái của chủ
-              cửa hàng.
-            </p>
-            <span class="line"></span>
-          </li>
-          <li>
-            <div class="question-arrow">
-              <span class="question">Địa chỉ của Showroom Cao Quỳnh nằm ở đâu?</span>
-              <i class="bx bxs-chevron-down arrow"></i>
-            </div>
-            <p>Hiện tại cửa hàng chúng tôi đang có 2 cơ sở:
-              <br>
-              - Cơ sở chính (cơ sở 1) nằm ở gần Chi Cục Thi Hành Án Huyện Nam Trực cụ thể ở xóm Trại - Thôn Nguyễn - Xã
-              Nam Cường <a class="map-text" href="https://goo.gl/maps/eR4J8z6YJiQwxVMD8">Tại đây</a>
-              <br>
-              - Cơ sở phụ (cơ sở 2) nằm cạnh Đường Vàng gần trung tâm y tế Nam Trực cụ thể chợ Chùa - Thôn Tư - Xã Nam
-              Giang <a class="map-text" href="https://goo.gl/maps/TnvmCVjLXEwXuKdV9">Tại đây</a>
-            </p>
-            <span class="line"></span>
-          </li>
-        </ul>
-      </div>
-  </section>
-
-  <section>
-    <div class="logos">
-      <div class="logos-slide">
-        <a href=""> <img src="./image/Coop-logo/cq-logo.webp" height="100" width="250"></a>
-        <a href="https://www.catalan.vn/vi"> <img src="./image/Coop-logo/catalan-logo.webp" height="100"
-            width="250"></a>
-        <a href="https://www.dulux.vn/"> <img src="./image/Coop-logo/dulux-logo.webp" height="100" width="250"></a>
-        <a href="https://dongtam.com.vn"> <img src="./image/Coop-logo/dong-tam-logo.webp" height="100" width="250"></a>
-        <a href="https://forich.vn/"> <img src="./image/Coop-logo/forich-logo.webp" height="100" width="250"></a>
-        <a href="https://tasaceramic.vn/"> <img src="./image/Coop-logo/tasa-logo.webp" height="100" width="250"></a>
-        <a href="https://www.mikado.com.vn/home/"> <img src="./image/Coop-logo/mikado-logo.webp" height="100"
-            width="250"></a>
-        <a href="https://viglaceratiles.vn/"> <img src="./image/Coop-logo/viglacera-logo.webp" height="100"
-            width="250"></a>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <script>
-    let li = document.querySelectorAll(".faq-text li");
-    for (var i = 0; i < li.length; i++) {
-      li[i].addEventListener("click", (e) => {
-        let clickedLi;
-        if (e.target.classList.contains("question-arrow")) {
-          clickedLi = e.target.parentElement;
-        } else {
-          clickedLi = e.target.parentElement.parentElement;
-        }
-        clickedLi.classList.toggle("showAnswer");
-      });
-    }
-  </script>
-
-  <script>
-    var copy = document.querySelector(".logos-slide").cloneNode(true);
-    document.querySelector(".logos").appendChild(copy);
-  </script>
-
-  <script src="./js/script.js"></script>
+    </section>
+    <section class="feature-section"><div class="feature-image"><img src="./css/showroom-banner.webp" alt="Không gian showroom Cao Quỳnh" loading="lazy"></div><div class="feature-copy"><p class="eyebrow">CHỌN ĐÚNG TỪ ĐẦU</p><h2>Mỗi chi tiết đều góp phần tạo nên <em>một không gian đáng sống.</em></h2><p>Từ bề mặt gạch, thiết bị phòng tắm đến màu sơn hoàn thiện – hãy bắt đầu với lựa chọn phù hợp cho phong cách và nhu cầu của gia đình.</p><a class="button button-dark" href="./gach.html">Xem bộ sưu tập <span>↗</span></a></div></section>
+    <section class="section brands-section"><div class="section-heading compact-heading"><div><p class="eyebrow">ĐỐI TÁC & THƯƠNG HIỆU</p><h2>Những thương hiệu<br><em>được showroom lựa chọn.</em></h2></div></div><div class="brand-logos">
+      <a href="https://www.catalan.vn/vi" target="_blank" rel="noopener"><img src="./image/Coop-logo/catalan-logo.webp" alt="Catalan" loading="lazy"></a>
+      <a href="https://www.dulux.vn/" target="_blank" rel="noopener"><img src="./image/Coop-logo/dulux-logo.webp" alt="Dulux" loading="lazy"></a>
+      <a href="https://dongtam.com.vn" target="_blank" rel="noopener"><img src="./image/Coop-logo/dong-tam-logo.webp" alt="Đồng Tâm" loading="lazy"></a>
+      <a href="https://forich.vn/" target="_blank" rel="noopener"><img src="./image/Coop-logo/forich-logo.webp" alt="Forich" loading="lazy"></a>
+      <a href="https://tasaceramic.vn/" target="_blank" rel="noopener"><img src="./image/Coop-logo/tasa-logo.webp" alt="Tasa" loading="lazy"></a>
+      <a href="https://www.mikado.com.vn/home/" target="_blank" rel="noopener"><img src="./image/Coop-logo/mikado-logo.webp" alt="Mikado" loading="lazy"></a>
+      <a href="https://viglaceratiles.vn/" target="_blank" rel="noopener"><img src="./image/Coop-logo/viglacera-logo.webp" alt="Viglacera" loading="lazy"></a>
+    </div></section>
+    <section class="faq-section"><div class="section faq-inner"><div class="faq-intro"><img class="faq-image" src="./image/FAQ.webp" alt="Hình ảnh minh họa câu hỏi thường gặp" loading="lazy"><p class="eyebrow">BẠN CÓ THỂ QUAN TÂM</p><h2>Câu hỏi<br><em>thường gặp.</em></h2><p>Một vài thông tin hữu ích trước khi ghé thăm showroom.</p></div><div class="faq-list">
+      <details><summary>Showroom kinh doanh những sản phẩm nào?</summary><p>Showroom Cao Quỳnh cung cấp các dòng gạch ốp lát, thiết bị vệ sinh, sen vòi, phụ kiện và sơn. Bạn có thể xem danh mục tương ứng trên website.</p></details>
+      <details><summary>Giờ mở cửa của showroom là khi nào?</summary><p>Showroom mở cửa từ 07:00 đến 21:00.</p></details>
+      <details><summary>Sản phẩm có được bảo hành không?</summary><p>Chính sách và thời gian bảo hành tùy theo từng dòng sản phẩm. Vui lòng liên hệ showroom để được tư vấn cụ thể.</p></details>
+      <details><summary>Showroom có những cơ sở nào?</summary><p>Hiện showroom có hai cơ sở tại khu vực Nam Trực. Địa chỉ và liên kết bản đồ được cung cấp ở phần Liên hệ bên dưới.</p></details>
+    </div></div></section>
+    <section class="section showroom-section" id="showrooms"><div class="section-heading"><div><p class="eyebrow">GHÉ THĂM CHÚNG TÔI</p><h2>Hai cơ sở,<br><em>một điểm đến tin cậy.</em></h2></div><a class="inline-link" href="tel:0975729739">Liên hệ tư vấn <span>↗</span></a></div><div class="showroom-grid">
+      <article class="showroom-card"><span class="location-number">01</span><p class="eyebrow">CƠ SỞ CHÍNH</p><h3>Showroom Cao Quỳnh</h3><p>Xóm Trại – Thôn Nguyễn, xã Nam Cường, khu vực Nam Trực.</p><a href="https://goo.gl/maps/eR4J8z6YJiQwxVMD8" target="_blank" rel="noopener">Xem chỉ đường <span>↗</span></a></article>
+      <article class="showroom-card"><span class="location-number">02</span><p class="eyebrow">CƠ SỞ 2</p><h3>Showroom Cao Quỳnh</h3><p>Chợ Chùa – Thôn Tư, xã Nam Giang, khu vực Nam Trực.</p><a href="https://goo.gl/maps/TnvmCVjLXEwXuKdV9" target="_blank" rel="noopener">Xem chỉ đường <span>↗</span></a></article>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="footer-main"><a class="brand footer-brand" href="./index.html"><img src="./image/Logos/QC_logo.webp" alt="Logo Cao Quỳnh"><span class="brand-copy"><strong>CAO QUỲNH</strong><small>GẠCH MEN & THIẾT BỊ</small></span></a><p>Đồng hành cùng bạn hoàn thiện không gian sống.</p><a class="footer-phone" href="tel:0975729739">0975 729 739</a></div><div class="footer-bottom"><span>© <span id="year"></span> Showroom Cao Quỳnh</span><a href="#main">Lên đầu trang ↑</a></div></footer>
+  <div class="mobile-contact" aria-label="Liên hệ nhanh"><a href="tel:0975729739"><span aria-hidden="true">☎</span> Gọi điện</a><a href="https://zalo.me/0975729739" target="_blank" rel="noopener"><span aria-hidden="true">✉</span> Zalo</a><a href="https://goo.gl/maps/eR4J8z6YJiQwxVMD8" target="_blank" rel="noopener"><span aria-hidden="true">⌖</span> Chỉ đường</a></div>
+  <script src="./js/modern-mobile.js"></script>
 </body>
-
 </html>
